@@ -23,6 +23,9 @@ public class TransactionHistory implements Serializable {
     @Enumerated(EnumType.STRING)
     private TransactionType transactionType;
 
+    @Column(name = "transaction_id", nullable = false)
+    private String transactionId;
+
     @Column(name = "transaction_amount", nullable = false)
     private BigDecimal transactionAmount;
 

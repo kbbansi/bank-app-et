@@ -10,4 +10,8 @@ import java.util.Optional;
 public interface CustomerAccountRepo extends JpaRepository<CustomerAccount, Long> {
 
     Optional<CustomerAccount> findByCustomerId(Long customerId);
+
+    Optional<CustomerAccount> findByAccountNumber(String accountNumber);
+
+    Optional<CustomerAccount> findByCustomerIdAndAccountNumber(Long customerId, String accountNumber);
 }
